@@ -1,4 +1,4 @@
-# ⚛️ Qu-assembly: Foundational Purely Quantum DNA Identification & BioBloQu Assembly Primitive
+# ⚛️ Qu-assembly: Foundational Purely Quantum DNA Identification & Assembly Primitive
 
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Qiskit](https://img.shields.io/badge/Qiskit-Grover%20Oracle-6929C4?logo=qiskit&logoColor=white)](https://qiskit.org/)
@@ -131,8 +131,8 @@ python QuAssembly.py
 
 ## 👥 Authors
 
-* **Deborah Bambil**
 * **Patrícia Verdugo Pascoal**
+* **Deborah Bambil**
 * **Elíbio Leopoldo Rech Filho**
 * **Rayane Nunes Lima**
 * **Marco Antônio de Oliveira**
