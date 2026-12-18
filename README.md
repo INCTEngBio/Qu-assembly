@@ -9,20 +9,6 @@
 
 > **Need whole-genome scalability (kb, Mb, Gb+)?** Use the scalable hybrid QRAM successor: **[QuRAM-assembly](https://github.com/INCTEngBio/QuRAM-assembly)**, featuring constant-memory $O(1)$ disk-to-disk streaming, 9-qubit non-Clifford $\text{MCP}(\pi)$ phase-kickback validation, 5-part 100-bp cassette ORF & junction homopolymer audits, $3' \to 5'$ reverse splicing, and NISQ noise benchmarking.
 
----
-
-## 🏗️ Quantum-to-Assembly Workflow
-
-```mermaid
-flowchart LR
-    A[Target Scars &<br/>Reference Segment] -->|5-Base Prefix<br/>5 Qubits| B[Grover Circuit<br/>H + Oracle + Diffuser]
-    B -->|1,024 Shots| C[AerSimulator<br/>Peak Probability]
-    C --> D[In Silico Replacement<br/>4-Part BioBloQu Block]
-    D --> E[Reconstructed Sequence<br/>& Probability Bar Chart]
-```
-
----
-
 ## ✨ Key Features
 
 * **Localized 5-Qubit Grover Identification:** Extracts a 5-base signature (`target[:5]`) from each target scar, executes superposition initialization, a multi-controlled `MCXGate` phase oracle (`nucleotide_oracle`), and Grover diffusion (`diffusion_operator`) on `AerSimulator` (`1,024` shots).
